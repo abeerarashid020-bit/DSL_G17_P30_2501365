@@ -1,0 +1,6 @@
+warehouse
+warehouse.exe
+data/generator
+data/generator.exe
+data/selftest_*
+*.o
